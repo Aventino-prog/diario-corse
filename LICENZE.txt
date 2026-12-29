@@ -1,0 +1,5 @@
+Componenti di terzi inclusi
+- ExcelJS 4.4.0, licenza MIT, https://github.com/exceljs/exceljs
+- jsPDF 2.5.1, licenza MIT, https://github.com/parallax/jsPDF
+- jsPDF-AutoTable 3.8.2, licenza MIT, https://github.com/simonbengtsson/jsPDF-AutoTable
+- Caratteri Barlow e Barlow Condensed, SIL Open Font License 1.1, https://github.com/jpt/barlow
